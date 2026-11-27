@@ -2,45 +2,185 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Conociendo La Plata</title>
-    <link rel="stylesheet" href="estilos.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conociendo La Plata</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #183653;
+}
+
+header {
+    background: linear-gradient(135deg, #123b63, #287bb5);
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+nav {
+    background: #102f4d;
+    padding: 16px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+main {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 15px;
+}
+
+section {
+    background: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #00000012;
+}
+
+h2 {
+    color: #17649b;
+}
+
+section p {
+    line-height: 1.8;
+}
+
+.download {
+    text-align: center;
+}
+
+button {
+    background: #1678bd;
+    color: white;
+    border: none;
+    padding: 17px 30px;
+    border-radius: 9px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #10588c;
+}
+
+footer {
+    background: #102f4d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width: 600px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+}
+</style>
 </head>
+
 <body>
 
-    <header>
-        <h1>Conociendo La Plata</h1>
-        <p>Descubrí la historia y los secretos
-        de la capital bonaerense.</p>
-    </header>
+<header>
+    <h1>Conociendo La Plata</h1>
+    <p>Descubrí la historia y los secretos de la capital bonaerense.</p>
+</header>
 
-    <main>
-        <h2>Bienvenidos a La Plata</h2>
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#historia">Historia</a>
+    <a href="#lugares">Lugares</a>
+    <a href="#guia">Descargar guía</a>
+</nav>
 
-        <p>
-            La Plata es la capital de la provincia
-            de Buenos Aires, Argentina. Es conocida
-            por su diseño urbano, sus diagonales
-            y sus edificios históricos.
-        </p>
+<main>
 
-        <section>
-            <h2>Descubrí nuestra guía</h2>
-            <p>
-                Descargá nuestro documento PDF
-                con información sobre la ciudad.
-            </p>
+<section id="inicio">
+    <h2>¡Bienvenidos a La Plata!</h2>
+    <p>
+        La Plata es la capital de la provincia de Buenos Aires,
+        Argentina. Es conocida por su diseño urbano, sus diagonales,
+        sus plazas y sus edificios históricos.
+    </p>
+</section>
 
-            <a href="Conociendo_La_Plata_Guia.pdf" download>
-                Descargar PDF
-            </a>
-        </section>
-    </main>
+<section id="historia">
+    <h2>Historia de la ciudad</h2>
+    <p>
+        La Plata fue fundada el 19 de noviembre de 1882
+        por Dardo Rocha. Fue diseñada como capital de la
+        provincia de Buenos Aires.
+    </p>
+    <p>
+        Su trazado urbano se destaca por sus calles en cuadrícula,
+        diagonales y espacios verdes.
+    </p>
+</section>
 
-    <footer>
-        <p>Conociendo La Plata | 2026</p>
-    </footer>
+<section id="lugares">
+    <h2>Lugares destacados</h2>
+
+    <h3>Catedral de La Plata</h3>
+    <p>Uno de los edificios más emblemáticos de la ciudad.</p>
+
+    <h3>Plaza Moreno</h3>
+    <p>Una de las plazas principales, ubicada frente a la Catedral.</p>
+
+    <h3>Museo de Ciencias Naturales</h3>
+    <p>Un importante museo perteneciente a la Universidad Nacional de La Plata.</p>
+
+    <h3>Paseo del Bosque</h3>
+    <p>Un gran espacio verde para disfrutar de la naturaleza.</p>
+</section>
+
+<section id="guia" class="download">
+    <h2>¡Descubrí nuestra guía!</h2>
+    <p>
+        Descargá nuestro documento PDF con información
+        sobre la historia, los lugares y la cultura de La Plata.
+    </p>
+
+    <a href="./Conociendo_La_Plata_Guia.pdf"
+       download="Conociendo_La_Plata_Guia.pdf">
+        <button type="button">DESCARGAR PDF</button>
+    </a>
+</section>
+
+</main>
+
+<footer>
+    <p>Conociendo La Plata © 2026</p>
+    <p>Una guía para descubrir nuestra ciudad.</p>
+</footer>
 
 </body>
 </html>
